@@ -1,0 +1,197 @@
+
+ * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.heading {
+  background: #f1eaff;
+  text-align: center;
+  height: 40px;
+  line-height: 40px;
+}
+
+.navbar {
+  background: linear-gradient(90deg, #5318eb, #ab6ef9);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+}
+
+.logo {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.navlinks {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.navlinks a {
+  color: white;
+  text-decoration: none;
+}
+
+.dropdown {
+  position: relative;
+}
+
+.drop-content {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 520px;
+  padding: 20px;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+.dropdown:hover .drop-content {
+  display: block;
+}
+
+.drop-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.col1 {
+  border-right: 1px solid #ddd;
+  padding-right: 20px;
+}
+
+.drop-image {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.drop-heading {
+  margin-bottom: 10px;
+}
+
+.drop-heading2 {
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.drop-list {
+  list-style: none;
+}
+
+.drop-list li {
+  margin-bottom: 8px;
+}
+
+.drop-list a {
+  color: black;
+}
+
+.auth-link a {
+  margin-left: 10px;
+}
+
+.button1 {
+  border: 1px solid white;
+  padding: 8px 14px;
+  color: white;
+  border-radius: 5px;
+}
+
+.button2 {
+  background: white;
+  color: #5318eb;
+  padding: 8px 14px;
+  border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+  margin-top: 100px;
+  background: linear-gradient(90deg, #5318eb, #ab6ef9);
+  color: white;
+  padding: 100px 0;
+  position: relative;
+}
+
+.hero-container {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+.cta {
+  margin-top: 30px;
+}
+
+.button3 {
+  background: white;
+  color: #5318eb;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 6px;
+}
+
+.button4 {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 14px 22px;
+  border-radius: 6px;
+}
+
+.video-wrapper {
+  width: 80%;
+  margin: 60px auto 0;
+}
+
+.video-wrapper video {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.hero-arc {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+/* SCROLL */
+.trm {
+  text-align: center;
+  margin: 80px 0 30px;
+  font-size: 32px;
+}
+
+.scroll {
+  overflow: hidden;
+}
+
+.images {
+  display: flex;
+  gap: 80px;
+  animation: scroll 12s linear infinite;
+}
+
+@keyframes scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
